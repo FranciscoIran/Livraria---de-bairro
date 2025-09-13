@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Livraria do Bairro — Catálogo</title>
+  <link rel="stylesheet" href="css/atomic/variables.css">
+  <link rel="stylesheet" href="css/atomic/atoms/text.css">
+  <link rel="stylesheet" href="css/atomic/molecules/card.css">
+  <link rel="stylesheet" href="css/atomic/organism/book-card.css">
+  <link rel="stylesheet" href="css/atomic/organism/header.css">
+  <link rel="stylesheet" href="css/atomic/organism/catalog.css">
+  <link rel="stylesheet" href="custom.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="header__title">Livraria do Bairro</h1>
+      <p class="header__lead">Curadoria cuidadosa, ambiente aconchegante — explore nosso catálogo.</p>
+      <div style="margin-top:1rem" class="flex">
+        <a class="btn--primary" href="admin.html">Área Administrativa</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section style="margin-top:1.25rem;">
+      <div class="space-between" style="margin-bottom:0.8rem;">
+        <h2>Catálogo</h2>
+        <div class="flex">
+          <input id="search" placeholder="Pesquisar por título ou autor" style=" padding: 0.5rem 0.75rem; border-radius:8px; border:1px solid rgba(0,0,0,0.06)">
+        </div>
+      </div>
+
+      <div id="bookGrid" class="book-grid">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container meta-muted">
+    © Livraria do Bairro — Todos os direitos reservados
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
